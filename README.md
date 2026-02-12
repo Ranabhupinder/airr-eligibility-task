@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
@@ -24,3 +25,6 @@ If you are developing a production application, we recommend using TypeScript wi
 # taskmangementsoftwaremvp8
 # taskmanagementsoftwaremvp4
 # taskmaangementsoftwaremvpv9
+=======
+# airr-eligibility-task
+>>>>>>> 90e4c1f2ab88407da888968b2c8353f014d45f17
